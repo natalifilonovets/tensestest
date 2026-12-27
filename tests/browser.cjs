@@ -18,6 +18,20 @@ const errors=[];
  page.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
  const action=name=>page.locator('[data-action="'+name+'"]').first().click();
  const state=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+ const checkChannel=async()=>{
+   const link=page.getByRole('link',{name:/@cherryladyenglish on Telegram/});
+   assert.equal(await link.getAttribute('href'),'https://t.me/cherryladyenglish');
+   assert.equal(await link.getAttribute('target'),'_blank');
+   assert.ok(await link.isVisible());
+   assert.ok(await link.evaluate(el=>{
+     const r=el.getBoundingClientRect();
+     return r.left>=0 && r.right<=innerWidth && r.height>=44 &&
+       [...el.parentElement.children].every(other=>{
+         const b=other.getBoundingClientRect();
+         return other===el || b.right<=r.left || b.left>=r.right || b.bottom<=r.top || b.top>=r.bottom;
+       });
+   }));
+ };
  const shot=async label=>{if(process.env.TRAINER_SHOTS)await page.screenshot({path:path.join(os.tmpdir(),'time-'+label+'.png'),fullPage:true})};
  const checkWidth=async label=>{
    const layout=await page.evaluate(()=>[document.documentElement.scrollWidth,innerWidth,...[...document.querySelectorAll('dialog[open],.exercise,.summary,.option,.insight,.progress,.mode,.modal-head')].filter(e=>e.scrollWidth>e.clientWidth+2).map(e=>e.className)]);
@@ -41,6 +55,7 @@ const errors=[];
    await page.evaluate(()=>localStorage.clear()); await page.reload();
    await page.waitForSelector('h1');
    await checkWidth('home');
+   await checkChannel();
    await shot('screen-'+width);
    await action('era');await checkWidth('guide');await page.keyboard.press('Escape');
    await action('teacher');await checkWidth('teacher');await shot('teacher-'+width);
@@ -56,6 +71,7 @@ const errors=[];
      assert.equal(await page.locator('.insight,.signal').count(),0);
      assert.ok(await page.locator('#answer [type=submit]').isDisabled());
      await checkWidth('training '+id);
+     await checkChannel();
      if(id==='ps-001')await shot('choice-'+width);
      if(id==='pa-020')await shot('dialogue-'+width);
      await respond(get(id),id==='pc-003'||id==='pa-020');
@@ -67,7 +83,7 @@ const errors=[];
      if(id==='pp-036'){
        await page.reload();assert.equal(await page.locator('.insight').count(),1);
        await action('continue');await page.locator('summary').click();
-       await checkWidth('profile');await shot('profile-'+width);
+       await checkWidth('profile');await checkChannel();await shot('profile-'+width);
      }
    }
    console.log(width,'layout, six topics and five formats OK');
@@ -149,6 +165,7 @@ const errors=[];
  await page.keyboard.press('Enter');assert.equal(await page.locator('.summary').count(),1);
  console.log('Mixed session, delayed retries, review, teacher settings, custom task, keyboard, reset OK');
  await page.goto(pathToFileURL(path.resolve('Time Control.html')).href);
+ await checkChannel();
  await action('start');await page.waitForSelector('.exercise');
  await page.reload();await page.waitForSelector('.exercise');
  console.log('Standalone file OK');

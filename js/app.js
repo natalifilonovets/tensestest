@@ -57,7 +57,13 @@ function header() {
   const sound=iconBtn('sound',profile.sound?'sound':'mute',profile.sound?'Mute sound':'Enable sound');
   $('#header').innerHTML=logo+`<nav aria-label="Main">${page==='training'?button('home',icon('pause',18)+'Pause','quiet'):button('guide',icon('book')+'<span>Grammar guide</span>','quiet guide-link','aria-label="Grammar guide"')}
     <span class="divider"></span>${sound}${iconBtn('settings','sliders','Settings')}</nav>`;
-  $('#footer').innerHTML=`${button('help',icon('help',18)+'How it works','quiet')}<span class="clock"><i></i>Local time <time></time></span>`;
+  $('#footer').innerHTML=`
+    ${button('help',icon('help',18)+'How it works','quiet')}
+    <a class="channel" href="https://t.me/cherryladyenglish" target="_blank" rel="noopener noreferrer"
+       aria-label="@cherryladyenglish on Telegram (opens in a new tab)">
+      ${icon('telegram',19)}@cherryladyenglish
+    </a>
+    <span class="clock"><i></i>Local time <time></time></span>`;
   tick();
 }
 function tick() {
