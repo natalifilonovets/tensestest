@@ -1,0 +1,24 @@
+# Иллюстрации
+
+Встроенный ImageGen. Локальные копии в WebP.
+
+## city.webp
+
+Use case: stylized-concept
+Asset type: Premium full-bleed atmospheric cityscape background for a time-themed educational experience. Ultra-wide landscape panorama, 2560x1280.
+Create an exquisite, sophisticated cinematic digital matte painting, beautifully crisp, naturalistic and finely detailed. A modern coastal metropolis viewed from high above a wide winding river at late blue hour, a visual passage of time from dusk to night across a SINGLE continuous city. In the left third a beautiful dense cluster of dark glass skyscrapers, one particularly tall graceful slender spire near the left edge, warm golden window lights, a soft warm apricot-pink band of lingering sunset and gold wispy clouds behind them at the far left horizon. Distant receding layers of city skyline and misty hills in the center. On the right third, a magnificent illuminated suspension bridge stretching diagonally from right foreground into the cool blue distance with elegant fine light cables and copper and white light trails. Hints of more buildings on the far right. Many tiny realistic lights, painterly soft lengthy gold, teal and cool blue reflections on dark rippling water. Mystical, calm, atmospheric. Refined premium editorial quality. 
+Very important layout: skyline horizon sits 55% down the image. Keep the middle open for interface overlay. Massive expanse of beautifully textured midnight navy sky in upper half with a few very subtle tiny pinprick stars transitioning to deep indigo on the right, dark and tranquil overhead, just a few long streaks of soft cloud by horizon, no moon or sun disc. Bottom quarter mostly deep dark navy water with faint reflections and silhouettes at the edges. Dramatic contrast, deep blacks. Wide-angle establishing shot, full bleed edge to edge. Just the beautiful scenic environment. No text, no signs, no logos, no symbols, no UI elements, no graphic overlays, no clocks, no borders, no people, no split or seam, no sci-fi neon.
+
+## places.webp
+
+Use case: stylized-concept
+Make a perfectly aligned 2x2 contact sheet of FOUR independent horizontal panoramas in equal quadrants with ZERO margin or spacing, no borders. Overall wide landscape 2560x1280. Each quadrant is a beautiful cinematic digital matte painting, realistic high detail premium editorial illustration of modern everyday urban life at dusk with rich midnight blues, deep teal and restrained soft warm amber practical lights in all four environments. Keep primary focal points near the middle height, as these will be used as panoramic header banners. No people required. 
+Top left quadrant: home workspace, a modern desk by a large window with a beautiful city skyline beyond, a lamp glowing over a notebook and laptop on the left, a lush houseplant. Top right quadrant: panoramic view from a modern airport terminal with large floor to ceiling windows looking out at an airplane parked by the gate in the blue dusk, departure lounge silhouettes. Bottom left quadrant: quiet inviting corner coffee shop on the ground floor along a rain-washed dark city street in the evening, amber light spilling from large windows, reflections on the pavement, storefront awnings and trees. Bottom right quadrant: inside a beautiful cozy city apartment, sofa, warm lamp, books and plants, open plan kitchen and a view from windows over buildings as the city wakes up. Atmospheric, carefully composed, elegant. Keep scenes distinct. No readable text, numbers, watermarks or logos. Absolutely no extra graphics, NO gutters.
+
+## journeys.webp
+
+Use case: stylized-concept
+Create a wide landscape 2:1 image as a contact sheet with TWO equally sized very wide panoramic landscapes, stacked vertically, perfectly aligned at the midpoint. Absolutely no margins, gutters, no border between them. The top half and bottom half are two independent ultra-wide horizontal scenes of everyday adult urban life, each is a refined high-detail naturalistic cinematic digital matte painting, rich moody midnight blues, deep teal and soft copper amber practical lights.
+Top half: elegant European glass-roofed railway station at dawn, a modern silver passenger train standing at a platform on the left, intricate roof structure above, platform lamps lit, warm light and silhouettes of commuters in the distance. 
+Bottom half: calm early morning urban street, looking down a tree-lined avenue with classic stone buildings on both sides, a few cars and bikes, and modern city towers in early golden light in the distance. Misty shafts of sunlight. 
+Each separate view should have a strong focal point in its center height, so they can be used as panoramic headers. Rich shadows with delicate light details. No typography, letters, labels, no numbers, no logos or watermark.
